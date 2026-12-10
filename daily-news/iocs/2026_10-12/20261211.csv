@@ -1,0 +1,5 @@
+ioc_type,ioc_value,date,category,actor,actor_attribute,malware,malware_type,reference,description,author,confidence
+ip,166.88.100.226,2026-12-09,srcip,unknown,unknown,unknown,unknown,https://www.fortiguard.com/psirt/FG-IR-26-290,AI generated. Attack source IP published by the vendor advisory for the exploited FortiManager authentication bypass CVE-2026-147577.,AI agent,medium
+ip,13.193.195.208,2026-12-09,srcip,unknown,unknown,unknown,unknown,https://www.fortiguard.com/psirt/FG-IR-26-290,AI generated. Attack source IP published by the vendor advisory for the exploited FortiManager authentication bypass CVE-2026-147577.,AI agent,medium
+ip,96.126.191.254,2026-12-09,srcip,unknown,unknown,unknown,unknown,https://www.fortiguard.com/psirt/FG-IR-26-290,AI generated. Attack source IP published by the vendor advisory for the exploited FortiManager authentication bypass CVE-2026-147577.,AI agent,medium
+ip,107.149.105.246,2026-12-09,srcip,unknown,unknown,unknown,unknown,https://www.fortiguard.com/psirt/FG-IR-26-290,AI generated. Attack source IP published by the vendor advisory for the exploited FortiManager authentication bypass CVE-2026-147577.,AI agent,medium
