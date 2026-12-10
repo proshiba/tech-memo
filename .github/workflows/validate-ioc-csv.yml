@@ -49,6 +49,9 @@ jobs:
           echo "Changed IOC CSV files:"
           cat /tmp/ioc_csv_files.tsv || true
 
+      - name: Test IOC URL validation
+        run: python3 -m unittest daily-news/tests/test_ioc_url_validation.py -v
+
       - name: Validate IOC CSV files
         shell: bash
         run: |
@@ -59,6 +62,9 @@ jobs:
           import re
           import sys
           from urllib.parse import urlsplit
+
+          sys.path.insert(0, str(pathlib.Path.cwd() / "daily-news" / "scripts"))
+          from ioc_url_validation import is_supported_url_scheme
 
           csv_list_path = pathlib.Path("/tmp/ioc_csv_files.tsv")
 
@@ -209,7 +215,7 @@ jobs:
                   add_error(path, line_no, f"URL must include scheme and host: {value}")
                   return
 
-              if parsed.scheme.lower() not in {"http", "https", "ftp", "wss"}:
+              if not is_supported_url_scheme(parsed.scheme):
                   add_error(path, line_no, f"unexpected URL scheme: {parsed.scheme}")
 
               if parsed.netloc.lower() in known_noise_domains and not parsed.path.strip("/"):
