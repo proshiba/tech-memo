@@ -1,0 +1,7 @@
+event_key,dimension,raw_value,normalized_value,confidence,note
+2026-12-28_vodafone_uk_customer_data_breach,product,Vodafone UK,vodafone_uk,high,侵害対象は英Vodafoneの顧客情報システム
+2026-12-28_vodafone_uk_customer_data_breach,initial_access,初期侵入経路は公表されていない,unknown,high,Markdownに初期侵入経路の記載なしと明記
+2026-12-28_vodafone_uk_customer_data_breach,actor_attribution,攻撃者の属性は公表されていない,unknown,high,帰属に関する記載なしと明記
+2026-12-28_rogers_customer_data_breach,product,Rogers Communications,rogers_communications,high,侵害対象はRogersの顧客サポート用社内システム
+2026-12-28_rogers_customer_data_breach,initial_access,初期侵入経路は公表されていない,unknown,high,Markdownに初期侵入経路の記載なしと明記
+2026-12-28_rogers_customer_data_breach,actor_attribution,攻撃者の属性は公表されていない,unknown,high,帰属に関する記載なしと明記
